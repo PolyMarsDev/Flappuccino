@@ -8,6 +8,8 @@ from bean import Bean
 from utils import clamp
 from utils import checkCollisions
 
+# fixed imports in main to correspond with other libraries
+
 
 def main():
     pygame.init()
